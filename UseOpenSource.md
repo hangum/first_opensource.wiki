@@ -1,0 +1,34 @@
+Tadpole DB Hub(올챙이)에 사용 된 오픈소스 및 외부 라이브러리
+
+- Eclipse RAP & RAP GEF Port, EMF, FileUpload etc(www.eclipse.org)
+- Amazon AWS java SDK(http://aws.amazon.com/en/sdkforjava/)
+- AWS Toolkit for Eclipse(https://aws.amazon.com/eclipse) and Drivers
+- Java Simplified Encryption(http://www.jasypt.org/)
+- Apache Hadoop, DBCP, iBatis, Commons, HttpComponents-client, log4j, slf4j.. etc
+- Java Excel API(http://jexcelapi.sourceforge.net/)
+- JSqlParser(https://github.com/JSQLParser/JSqlParser)
+- SQLFormatter(?)
+- Gson(https://code.google.com/p/google-gson/)
+- Cubrid JDBC Driver
+- Apache Hive JDBC Driver
+- MariaDB JDBC Driver
+- MongoDB JDBC Driver
+- MSSQL JDBC Driver(jtds, http://jtds.sourceforge.net/)
+- MSSQL JDBC Driver(https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15)
+- MySQL JDBC Driver
+- Oracle JDBC Driver
+- PostgreSQL JDBC Driver
+- SQLite JDBC Driver
+- Apache Tajo JDBC Driver
+- Elasticsearch Java driver
+- Redis java driver(https://lettuce.io/)
+- Hadoop lib
+- ACE Editor (https://ace.c9.io/)
+- LDAP library for Java(http://www.ldaptive.org/)
+- OneLogin's SAML Java Toolkit(https://github.com/onelogin/java-saml)
+- MongoDb JDBC Driver(https://bitbucket.org/dbschema/mongodb-jdbc-driver)
+- Rhino javascript (https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino)
+- Native Operating System and Hardware Information(https://github.com/oshi/oshi)
+- Zip4j - A java library for zip files/streams(https://github.com/srikanth-lingala/zip4j)
+- sql-formatter(https://github.com/vertical-blank/sql-formatter)
+- jdbc-redis(https://github.com/mtpettyp/jdbc-redis) Driver
